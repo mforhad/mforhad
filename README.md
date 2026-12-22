@@ -1,6 +1,6 @@
 ### Hi, I'm Forhad 👋
 
-**Data Engineer** · MSc in Data Engineering and Analytics (TUM) · Ex-Samsung, Ex-Rohde & Schwarz
+**Software & Data Engineer** · MSc in Data Engineering and Analytics (TUM) · Ex-Samsung, Ex-Rohde & Schwarz
 
 [Portfolio](https://mforhad.github.io) · [CV (PDF)](https://mforhad.github.io/CV_Md_Forhad_Hossain.pdf) · [LinkedIn](https://linkedin.com/in/forhadse) · [Email](mailto:forhadibadu@gmail.com)
 
