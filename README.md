@@ -9,4 +9,4 @@
 - 💼 Previously: Senior Data Scientist and AI Engineer at The Modesty Argument UG · Working Student at Rohde & Schwarz GmbH & Co. KG · Senior Software Engineer at Samsung R&D Institute Bangladesh
 - 📚 MSc in Data Engineering and Analytics, Technical University of Munich (TUM)
 
-**Tech:** SQL · ETL/ELT · Apache Kafka · PostgreSQL · MySQL · MongoDB · Google Cloud · Docker · Kubernetes · Python · C++ · Bash · Git · GitHub · GitLab · PyTorch · TensorFlow · Federated Learning · Django · Flask · FastAPI
+**Tech:** SQL · ETL/ELT · Apache Kafka · PostgreSQL · MySQL · MongoDB · Google Cloud · Docker · Kubernetes · Python · C++ · Bash · Git · GitHub · GitLab · PyTorch · TensorFlow · Federated Learning · Claude Code · OpenAI Codex · GitHub Copilot · Django · Flask · FastAPI
